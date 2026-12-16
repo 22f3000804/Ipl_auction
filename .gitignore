@@ -1,7 +1,15 @@
-data/raw/
-data/processed/
-models/
+# big / rebuildable files stay out of git
+data/raw/*
+data/processed/*
+models/*
 __pycache__/
 .venv/
 notebooks/outputs/
 kaggle_upload/
+
+# but the app needs these small ones to run on streamlit cloud
+!data/raw/names.csv
+!data/processed/player_ratings.csv
+!data/processed/player_teams.csv
+!models/price_model.pkl
+!models/results.json
