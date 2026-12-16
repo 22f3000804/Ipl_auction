@@ -1,0 +1,37 @@
+{
+  "best": "Random Forest",
+  "results": [
+    {
+      "model": "Linear Regression",
+      "RMSE (Cr)": 3.42,
+      "MAE (Cr)": 1.85,
+      "R2": 0.347
+    },
+    {
+      "model": "Random Forest",
+      "RMSE (Cr)": 3.27,
+      "MAE (Cr)": 1.81,
+      "R2": 0.4
+    },
+    {
+      "model": "XGBoost",
+      "RMSE (Cr)": 3.33,
+      "MAE (Cr)": 1.84,
+      "R2": 0.377
+    }
+  ],
+  "importance": {
+    "base_price_cr": 0.5965,
+    "overseas": 0.0344,
+    "overall": 0.0864,
+    "bat_rating": 0.0265,
+    "bowl_rating": 0.018,
+    "is_keeper": 0.0007,
+    "matches": 0.1105,
+    "runs": 0.0274,
+    "bat_sr": 0.0363,
+    "wickets": 0.0296,
+    "econ": 0.0331,
+    "played_ipl": 0.0007
+  }
+}
