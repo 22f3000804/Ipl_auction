@@ -10,12 +10,6 @@ An auction assistant for IPL teams. Pick a franchise (for example Lucknow Super 
 Built with Python, pandas, scikit-learn, XGBoost, PuLP and Streamlit on ball-by-ball data from every IPL match
 (2008 to 2026) for the IPL 2027 mini auction (16 Dec 2026).
 
-| | |
-|---|---|
-| ![Team needs](docs/screenshots/1_team_dashboard.png) | ![Auction targets](docs/screenshots/2_auction_targets.png) |
-| Team dashboard: the squad and what it needs | Auction targets: fit, estimated price, max bid, tag |
-| ![Best squad plan](docs/screenshots/3_best_squad_plan.png) | ![Compare players](docs/screenshots/4_compare_players.png) |
-| Best squad plan (integer linear programming) | Compare players on a radar chart |
 
 ## Why I built this
 
